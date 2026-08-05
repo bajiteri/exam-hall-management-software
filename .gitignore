@@ -1,0 +1,20 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+
+# Secrets / environment
+.env
+*.env
+!.env.example
+
+# Contains real student/teacher PII — never publish
+attached_assets/
+
+# Replit / agent scratch
+.local/
+.replit
+# Duplicate of the app — don't publish
+export-package/
